@@ -28,22 +28,22 @@
   },
   "homepage": "https://github.com/alex-ju/gov-web-performance#readme",
   "dependencies": {
-    "@carbon/charts": "^1.27.27",
-    "@carbon/charts-react": "^1.27.27",
-    "@carbon/react": "^1.121.0",
+    "@carbon/charts": "^1.27.28",
+    "@carbon/charts-react": "^1.27.28",
+    "@carbon/react": "^1.123.0",
     "d3": "^7.9.2",
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@types/d3": "^7.4.3",
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "chrome-launcher": "^1.2.3",
-    "lighthouse": "^13.6.0",
-    "sass": "^1.108.2",
-    "typescript": "^7.0.2"
+    "lighthouse": "^13.9.1",
+    "sass": "^2.3.0",
+    "typescript": "^7.1.2"
   }
 }
